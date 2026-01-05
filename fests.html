@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Fairs & Fests – Himachal Tourism</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<style>
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+}
+
+/* ===== HERO ===== */
+.hero{
+  height:420px;
+  background:url("https://www.financialexpress.com/wp-content/uploads/2023/12/Winter-Carnival-3-PTI.jpg?w=1024") center/cover no-repeat;
+  position:relative;
+}
+.hero-title{
+  position:absolute;
+  bottom:30px;
+  left:40px;
+  background:rgba(0,0,0,0.65);
+  color:#fff;
+  padding:14px 26px;
+  font-size:30px;
+}
+
+/* ===== INTRO ===== */
+.intro{
+  padding:60px 120px;
+  text-align:center;
+}
+.intro p{
+  line-height:1.8;
+  color:#555;
+}
+
+/* ===== CONTENT BLOCKS ===== */
+.block{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+  padding:60px 120px;
+  align-items:center;
+}
+.image-box{
+  height:280px;
+  border-radius:10px;
+  background-size:cover;
+  background-position:center;
+  transition:transform .4s;
+}
+.image-box:hover{
+  transform:scale(1.05);
+}
+
+.img1{
+  background-image:url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200");
+}
+.img2{
+  background-image:url("https://images.fineartamerica.com/images/artworkimages/mediumlarge/1/ganges-river-valley-nila-newsom.jpg");
+}
+
+.block.dark{
+  background:#111;
+  color:#eee;
+}
+.block.dark p{
+  color:#ddd;
+}
+
+/* ===== TABS ===== */
+.tabs{
+  padding:60px 120px;
+}
+.tab-layout{
+  display:grid;
+  grid-template-columns:260px 1fr;
+  gap:30px;
+}
+.tab-buttons button{
+  width:100%;
+  padding:15px;
+  margin-bottom:10px;
+  border:none;
+  background:#eee;
+  cursor:pointer;
+  font-weight:bold;
+}
+.tab-buttons button.active{
+  background:#11a676;
+  color:#fff;
+}
+.tab-content{
+  display:none;
+  background:#f8f8f8;
+  padding:25px;
+  border-radius:6px;
+}
+
+/* ===== FOOTER ===== */
+footer{
+  background:#111;
+  color:#ccc;
+  padding:40px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:900px){
+  .block,
+  .tab-layout{
+    grid-template-columns:1fr;
+  }
+  .intro,
+  .block,
+  .tabs{
+    padding:40px 25px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-title">Fairs & Fests</div>
+</section>
+
+<!-- INTRO -->
+<section class="intro">
+  <p>
+    Himachal Pradesh celebrates life through fairs and festivals that reflect
+    centuries of tradition, devotion, and vibrant culture.
+  </p>
+</section>
+
+<!-- BLOCK 1 -->
+<section class="block">
+  <div class="image-box img1"></div>
+  <p>
+    Festivals bring together trade, religion and celebration, giving visitors
+    a cultural experience rooted in tradition.
+  </p>
+</section>
+
+<!-- BLOCK 2 -->
+<section class="block dark">
+  <p>
+    Each valley celebrates unique fairs linked with agriculture, seasons and
+    spiritual belief systems.
+  </p>
+  <div class="image-box img2"></div>
+</section>
+
+<!-- TABS -->
+<section class="tabs">
+  <h2>Festivals by Season</h2>
+
+  <div class="tab-layout">
+    <div class="tab-buttons">
+      <button class="tab-btn active" data-tab="t1">Jan – Feb</button>
+      <button class="tab-btn" data-tab="t2">Mar – May</button>
+      <button class="tab-btn" data-tab="t3">Jun – Aug</button>
+      <button class="tab-btn" data-tab="t4">Sep – Dec</button>
+    </div>
+
+    <div class="tab-content" id="t1">
+      <b>Winter Festivals</b>
+      <p>New Year celebrations, Winter Carnival, snow festivals.</p>
+    </div>
+
+    <div class="tab-content" id="t2">
+      <b>Spring Festivals</b>
+      <p>Holi, Shivratri, Minjar fairs.</p>
+    </div>
+
+    <div class="tab-content" id="t3">
+      <b>Summer Festivals</b>
+      <p>Kullu Dussehra and valley fairs.</p>
+    </div>
+
+    <div class="tab-content" id="t4">
+      <b>Autumn Festivals</b>
+      <p>Lavi Fair, Diwali celebrations.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© Himachal Tourism – College Assignment</p>
+</footer>
+
+<script>
+$(document).ready(function(){
+  $("#t1").show();
+
+  $(".tab-btn").click(function(){
+    $(".tab-btn").removeClass("active");
+    $(this).addClass("active");
+
+    $(".tab-content").hide();
+    $("#" + $(this).data("tab")).fadeIn(300);
+  });
+});
+</script>
+
+</body>
+</html>

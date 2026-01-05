@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Accommodations | Himachal Tourism</title>
+
+<style>
+body { font-family: Arial; margin:0; }
+.navbar { background:#eaf6f7; padding:15px; display:flex; justify-content:space-between; }
+nav a { margin:10px; text-decoration:none; color:black; }
+.active { background:#2e9fa8; color:white; padding:6px 12px; }
+
+.section { padding:40px; }
+.dropdown { width:300px; margin-bottom:20px; }
+button {
+  width:100%; padding:12px; background:#2e9fa8;
+  color:white; border:none; cursor:pointer; text-align:left;
+}
+.content { display:none; background:#f1f1f1; padding:10px; }
+
+/* ...existing code... */
+
+/* Added: attractive border, rounded corners and subtle shadow for the image */
+.section img {
+  display:block;
+  margin:0 auto 20px auto;
+  max-width:100%;
+  height:auto;
+  border:6px solid #2e9fa8;
+  border-radius:12px;
+  box-shadow:0 8px 20px rgba(46,159,168,0.18);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.section img:hover {
+  transform: translateY(-6px);
+  box-shadow:0 18px 30px rgba(46,159,168,0.2);
+}
+</style>
+
+<script>
+function toggleAcc(id){
+  let x = document.getElementById(id);
+  x.style.display = (x.style.display==="block")?"none":"block";
+}
+</script>
+</head>
+
+<body>
+
+<div class="navbar">
+  <b>Himachal Tourism</b>
+  <nav>
+    <a href="destinations.html">Destinations</a>
+    <a href="contact.html">Contact</a>
+    <a class="active">Accommodations</a>
+  </nav>
+</div>
+
+<div class="section">
+<h2>Accommodation Facilities</h2>
+<img src="https://imgs.search.brave.com/hJn04mYka8aqYBGHTN5H9SqPRJisJzo_lBjfX5d2DS4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/Y2hlY2tmcm9udC5j/b20vd3AtY29udGVu/dC91cGxvYWRzLzIw/MjIvMDQvc2VsbC1t/b3JlLWJ5LWZlYXR1/cmluZy1vdXRkb29y/LXNwYWNlLXdpdGgt/YmV0dGVyLXBob3Rv/cy5qcGc" alt="Accommodations">
+  
+<!-- ...existing code... -->
+<div class="dropdown">
+<button onclick="toggleAcc('a1')">Government Guest Houses</button>
+<div id="a1" class="content">
+<p>HPTDC Hotels</p><p>Forest Rest Houses</p><p>Circuit Houses</p>
+</div>
+</div>
+
+<div class="dropdown">
+<button onclick="toggleAcc('a2')">Private Hotels</button>
+<div id="a2" class="content">
+<p>Budget Hotels</p><p>Luxury Hotels</p><p>Resorts</p>
+</div>
+</div>
+
+<div class="dropdown">
+<button onclick="toggleAcc('a3')">Alternative Stays</button>
+<div id="a3" class="content">
+<p>Homestays</p><p>Hostels</p><p>Eco Lodges</p>
+</div>
+</div>
+
+</div>
+<h2> Online booking</h2>
+<a href="booking.html">click to book</a>
+
+</body>
+</html>

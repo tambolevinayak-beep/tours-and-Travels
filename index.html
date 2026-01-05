@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Himachal Tourism (Recreated)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<style>
+.quick-links-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 50px;
+  background: #fff;
+}
+
+/* CARD */
+.ql-image-card {
+  position: relative;
+  height: 260px;
+  overflow: hidden;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+/* IMAGE */
+.ql-image-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+/* OVERLAY */
+.ql-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* TITLE */
+.ql-overlay h3 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+/* RED LINE */
+.underline {
+  width: 40px;
+  height: 3px;
+  background: red;
+  margin-bottom: 10px;
+}
+
+/* VIEW MORE */
+.ql-overlay p {
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+/* HOVER EFFECT */
+.ql-image-card:hover img {
+  transform: scale(1.1);
+}
+ 
+.quick-links-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 35px;
+  padding: 60px 80px;
+  background: #fff;
+}
+
+/* CARD */
+.ql-image-card {
+  position: relative;
+  height: 280px;
+  overflow: hidden;
+  border-radius: 12px;
+  text-decoration: none;
+}
+
+/* IMAGE */
+.ql-image-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+/* OVERLAY (always visible for title) */
+.ql-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  padding-bottom: 25px;
+  text-align: center;
+
+  background: linear-gradient(
+    to top,
+    rgba(0,0,0,0.6),
+    rgba(0,0,0,0.25),
+    rgba(0,0,0,0)
+  );
+
+  color: #fff;
+  transition: background 0.4s ease;
+}
+
+/* TITLE ALWAYS VISIBLE */
+.ql-overlay h3 {
+  font-size: 26px;
+  margin: 0;
+}
+
+/* RED LINE & TEXT HIDDEN INITIALLY */
+.underline,
+.ql-overlay p {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+}
+
+/* HOVER EFFECTS */
+.ql-image-card:hover img {
+  transform: scale(1.15);
+}
+
+.ql-image-card:hover .ql-overlay {
+  background: rgba(0,0,0,0.55);
+}
+
+.ql-image-card:hover .underline,
+.ql-image-card:hover p {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* RED LINE */
+.underline {
+  width: 40px;
+  height: 3px;
+  background: red;
+  margin: 10px 0;
+}
+
+/* ================= TOP DESTINATION ================= */
+.top-destination {
+  padding: 80px;
+  background: #f9f9f9;
+}
+
+.top-destination h2 {
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 50px;
+}
+
+.dest-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.dest-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+
+.dest-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.dest-item img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.dest-text {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #444;
+}
+
+/* -------------------- FOOTER -------------------- */
+footer {
+  background: #ffffff;
+  padding: 60px 80px;
+  border-top: 1px solid #ddd;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+}
+
+.footer-grid h4 {
+  margin-bottom: 15px;
+}
+
+.footer-grid ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-grid li {
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #333;
+}
+
+/* Responsive */
+@media(max-width: 900px) {
+  .dest-container {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- TOP INFO BAR -->
+<div class="top-bar">
+  <span>Official Tourism Portal | Government of Mountain State</span>
+</div>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">Himachal Tourism</div>
+
+  <nav id="nav-links">
+    <a class="active" href="#">Home</a>
+    <a href="contact.html">Contact Us</a>
+ 
+    <a href="destinations.html">Destinations</a>
+   
+    <a href="accomadation.html">Accommodations</a>
+  </nav>
+
+  <div class="menu-btn" id="menu-btn">☰</div>
+</header>
+
+<!-- HERO SLIDER -->
+<section class="slider">
+  <img src="https://himachaltourism.gov.in/wp-content/uploads/2020/10/Yula-Kanda-Lake-Kinnaur-e1602256549565.jpg" class="slide active">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSveb90q-J1Cgfy0bKkHAuTGDTqvHQfIVuQOQ&s" class="slide">
+  <img src="https://himachaltourism.gov.in/wp-content/uploads/2020/10/Yula-Kanda-Lake-Kinnaur-e1602256549565.jpg" class="slide">
+
+  <div class="overlay-text">
+    <h1>Rashtrapati Niwas, Mashobra</h1>
+    <p>Discover heritage amidst the Himalayas</p>
+  </div>
+</section>
+
+<!-- QUICK LINKS -->
+<!-- <section class="quick-links">
+  <div class="ql-card">Adventure</div>
+  <div class="ql-card">Spiritual</div>
+  <div class="ql-card">Nature</div>
+  <div class="ql-card">Culture</div>
+</section> -->
+<!-- QUICK LINKS (IMAGE CARDS) -->
+<section class="quick-links-grid">
+
+  <a href="himalys.html" class="ql-image-card">
+    <img src="https://www.himalayanwonders.com/siteblog/wp-content/uploads/2016/01/dhaulagiri.jpg" alt="Himalayas">
+    <div class="ql-overlay">
+      <h3>Himalayas</h3>
+      <span class="underline"></span>
+      <p>View More</p>
+    </div>
+  </a>
+
+  <a href="flora.html" class="ql-image-card">
+    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" alt="Flora & Fauna">
+    <div class="ql-overlay">
+      <h3>Flora & Fauna</h3>
+      <span class="underline"></span>
+      <p>View More</p>
+    </div>
+  </a>
+
+  <a href="fests.html" class="ql-image-card">
+    <img src="https://media.istockphoto.com/id/472103121/photo/westleton-barrel-fair.jpg?s=612x612&w=0&k=20&c=boNULP9_66IAxnCFRQ-zmQcfHBfRX6g3AFSxAMvFr5s=" alt="Fairs & Fests">
+    <div class="ql-overlay">
+      <h3>Fairs & Fests</h3>
+      <span class="underline"></span>
+      <p>View More</p>
+    </div>
+  </a>
+
+  <!-- <a href="#culture" class="ql-image-card">
+    <img src="https://images.unsplash.com/photo-1548013146-72479768bada" alt="Cuisine">
+    <div class="ql-overlay">
+      <h3>Cuisine</h3>
+      <span class="underline"></span>
+      <p>View More</p>
+    </div>
+  </a> -->
+
+  <a href="adventuree.html" class="ql-image-card">
+    <img src="https://imgs.search.brave.com/Y-DbJQKZqsKXoxgeIQsjLlRwVWS0aWSB5i_SDSEDrl8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wMjcv/MTA0LzY5Mi9zbWFs/bC9hZHZlbnR1cmUt/Y29uY2VwdC1jYXB0/dXJlZC1pbi1hLWNv/bXBvc2l0ZS1pbWFn/ZS1vZi1zaWxob3Vl/dHRlLXJhcHBlbGxp/bmctZnJvbS1hLWNs/aWZmLWF0LWNvbG9y/ZnVsLXN1bnJpc2Ut/b3Itc3Vuc2V0LXNo/b3djYXNpbmctc3R1/bm5pbmctbW91bnRh/aW5zLWluLWJyaXRp/c2gtY29sdW1iaWEt/Y2FuYWRhLWZyZWUt/cGhvdG8uanBn" alt="Adventure">
+    <div class="ql-overlay">
+      <h3>Adventure</h3>
+      <span class="underline"></span>
+      <p>View More</p>
+    </div>
+  </a>
+
+  <!-- <a href="#culture" class="ql-image-card">
+    <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da" alt="Culture & Heritage">
+    <div class="ql-overlay">
+      <h3>Culture & Heritage</h3>
+      <span class="underline"></span>
+      <p>View More</p>
+    </div>
+  </a> -->
+
+</section>
+
+
+
+<!-- QUICK LINKS (UNCHANGED CONTENT) -->
+<section class="quick-links-grid">
+  <!-- your 6 cards EXACTLY SAME (kept as is) -->
+  <!-- code omitted here for brevity in explanation -->
+</section>
+
+<!-- ================= TOP DESTINATION ================= -->
+<section class="top-destination">
+  <h2>Top Destination</h2>
+
+  <div class="dest-container">
+    <div class="dest-list">
+      <div class="dest-item">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+        <div>
+          <h4>Shimla</h4>
+          <p>Read More</p>
+        </div>
+      </div>
+
+      <div class="dest-item">
+        <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da">
+        <div>
+          <h4>Manali</h4>
+          <p>Read More</p>
+        </div>
+      </div>
+
+      <div class="dest-item">
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470">
+        <div>
+          <h4>Dharamshala</h4>
+          <p>Read More</p>
+        </div>
+      </div>
+
+      <div class="dest-item">
+        <img src="https://images.unsplash.com/photo-1548013146-72479768bada">
+        <div>
+          <h4>Chamba</h4>
+          <p>Read More</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="dest-text">
+      While traditionally Himachal was known as a summer destination, the Department of Tourism & Civil Aviation has taken special efforts to break seasonality and promote tourism throughout the year. Himachal is now known as “A Destination for All Seasons and All Reasons”.
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="footer-grid">
+
+    <div>
+      <h4>Tourism Information</h4>
+      <ul>
+        <li>Himachal Tourism eServices</li>
+        <li>News / Latest Updates</li>
+        <li>Tourist Statistics</li>
+        <li>Hotels & Bed Capacity</li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Downloads</h4>
+      <ul>
+        <li>Notifications</li>
+        <li>Land Acquisition</li>
+        <li>Airport Expansion</li>
+        <li>Tenders / EOI</li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Policies & Guidelines</h4>
+      <ul>
+        <li>Home Stay Rules 2025</li>
+        <li>Tourism Policy 2019</li>
+        <li>Adventure Rules</li>
+        <li>Water Sports Rules</li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Other Links</h4>
+      <ul>
+        <li>Government of India</li>
+        <li>Government of Himachal</li>
+        <li>Tourism GIS Portal</li>
+        <li>HP Tourism Corporation</li>
+      </ul>
+    </div>
+
+  </div>
+</footer>
+
+
+  <p>© 2026 Himachal Tourism | Government Initiative</p>
+
+
+<script src="js/main.js"></script>
+</body>
+</html>

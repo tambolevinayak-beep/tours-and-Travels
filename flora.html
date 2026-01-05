@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Flora & Fauna | Himachal Tourism</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height:1.8;
+  color:#333;
+}
+h1,h2,h3,h4{margin:0}
+
+/* HERO */
+.hero{
+  position:relative;
+}
+.hero img{
+  width:100%;
+  height:420px;
+  object-fit:cover;
+}
+.hero h1{
+  position:absolute;
+  bottom:30px;
+  left:40px;
+  color:#fff;
+  font-size:42px;
+  background:rgba(0,0,0,0.55);
+  padding:12px 25px;
+  border-radius:5px;
+}
+
+/* SECTION */
+.section{
+  padding:70px 80px;
+  display:grid;
+  grid-template-columns: 2fr 1fr;
+  gap:40px;
+  align-items:center;
+}
+.section img{
+  width:100%;
+  border-radius:10px;
+}
+
+/* DARK */
+.section.dark{
+  background:#000;
+  color:#fff;
+  grid-template-columns:1fr 2fr;
+}
+
+/* LIST SECTION */
+.text-section{
+  padding:60px 80px;
+}
+.text-section h4{
+  margin-top:25px;
+  color:#1a6f4a;
+}
+
+/* CARD GRID */
+.card-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:30px;
+  padding:60px 80px;
+}
+.card{
+  position:relative;
+  height:260px;
+  border-radius:12px;
+  overflow:hidden;
+}
+.card img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+.card-overlay{
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.5);
+  color:#fff;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+.card-overlay h3{
+  font-size:28px;
+}
+.card-overlay span{
+  width:40px;
+  height:3px;
+  background:red;
+  margin:10px 0;
+}
+
+/* FOOTER */
+.footer{
+  background:#111;
+  color:#ccc;
+  padding:40px;
+  text-align:center;
+  font-size:14px;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .section,.section.dark{
+    grid-template-columns:1fr;
+    padding:40px 25px;
+  }
+  .card-grid{
+    grid-template-columns:1fr;
+    padding:40px 25px;
+  }
+  .hero h1{
+    font-size:28px;
+    left:20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <img src="https://maharashtratourism.gov.in/wp-content/uploads/2023/10/Koyna-wildlife-sanctuary.jpg">
+  <h1>Flora & Fauna</h1>
+</section>
+
+<!-- INTRO -->
+<section class="section">
+  <p>
+    A green pearl in the Himalayan crown, Himachal Pradesh is blessed with rich
+    flora and fauna. Snow leopards, Himalayan bears, musk deer and rare birds
+    thrive in its forests and alpine meadows.
+  </p>
+  <img src="https://himachaltourism.gov.in/wp-content/uploads/2019/05/State-Bird-Western-Tragopan.jpg">
+</section>
+
+<!-- DARK -->
+<section class="section dark">
+  <p>
+    In the highlands, the elusive snow leopard hunts blue sheep.
+    Western Tragopan and Monal pheasants find protected shelter in
+    Great Himalayan National Park.
+  </p>
+  <img src="https://himachaltourism.gov.in/wp-content/uploads/2019/05/Western-Tragopan-.jpg">
+</section>
+
+<!-- ANIMALS -->
+<section class="text-section">
+  <h4>Snow Leopard</h4>
+  <p>State animal of Himachal Pradesh, adapted to extreme cold.</p>
+
+  <h4>Himalayan Yak</h4>
+  <p>Massively built long-haired bovine used as a beast of burden.</p>
+
+  <h4>Himalayan Black Bear</h4>
+  <p>Powerful and aggressive bear inhabiting forested regions.</p>
+
+  <h4>Monal</h4>
+  <p>Colorful pheasant found in higher Himalayan ranges.</p>
+
+  <h4>Musk Deer</h4>
+  <p>Rare deer known for aromatic musk glands.</p>
+</section>
+
+<!-- WETLAND -->
+<section class="section">
+  <p>
+    Pong Dam Wetland is a Ramsar site attracting thousands of migratory birds.
+    The waters also host the famous Golden Mahseer fish.
+  </p>
+  <img src="https://himachaltourism.gov.in/wp-content/uploads/2019/02/pong-dam.jpg">
+</section>
+
+<!-- CARDS -->
+<section class="card-grid">
+  <div class="card">
+    <img src="https://himachaltourism.gov.in/wp-content/uploads/2019/02/Musk-Deer-found-in-GHNP-above-3500-m.jpg">
+    <div class="card-overlay">
+      <h3>Sanctuaries</h3>
+      <span></span>
+      <p>View More</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://himachaltourism.gov.in/wp-content/uploads/2019/02/Rhododendron-flower.jpg">
+    <div class="card-overlay">
+      <h3>Nature Parks</h3>
+      <span></span>
+      <p>View More</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  © 2026 Himachal Tourism | Static HTML Clone for College Assignment
+</footer>
+
+</body>
+</html>

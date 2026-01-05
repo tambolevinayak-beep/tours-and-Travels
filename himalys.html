@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    /* ================= GREAT HIMALAYAS ================= */
+
+.himalaya-section {
+  margin-top: 80px;
+}
+
+/* Banner */
+.himalaya-banner {
+  position: relative;
+}
+
+.himalaya-banner img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+}
+
+.himalaya-banner h2 {
+  position: absolute;
+  bottom: 30px;
+  left: 40px;
+  color: white;
+  font-size: 42px;
+  background: rgba(0,0,0,0.5);
+  padding: 10px 20px;
+  border-radius: 5px;
+}
+
+/* Content rows */
+.himalaya-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  padding: 70px 80px;
+  align-items: center;
+}
+
+.himalaya-content img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Light & Dark blocks */
+.himalaya-content.light {
+  background: #ffffff;
+}
+
+.himalaya-content.dark {
+  background: #000;
+  color: #fff;
+}
+
+/* Text */
+.himalaya-content p {
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .himalaya-content {
+    grid-template-columns: 1fr;
+  }
+
+  .himalaya-banner h2 {
+    font-size: 28px;
+    left: 20px;
+  }
+}
+</style>
+
+</head>
+<body>
+    <!-- ================= GREAT HIMALAYAS SECTION ================= -->
+<section id="great-himalayas" class="himalaya-section">
+
+  <!-- Banner -->
+  <div class="himalaya-banner">
+    <img src="https://lp-cms-production.imgix.net/2021-01/GettyRF_450207051.jpg?auto=compress&format=auto&fit=crop&q=50&w=1200&h=800" alt="Great Himalayas">
+    <h2>Great Himalayas</h2>
+  </div>
+
+  <!-- Content Block 1 -->
+  <div class="himalaya-content light">
+    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470">
+    <p>
+      Rising from the Shivalik ranges and moving higher into the mid-Himalayas,
+      Greater Himalayas extend beyond into the trans-Himalayan vast expanse of
+      western Tibet. Himachal Pradesh is a land of grand diversity.
+    </p>
+  </div>
+
+  <!-- Content Block 2 -->
+  <div class="himalaya-content dark">
+    <p>
+      This highest mountain chain in the world has been revered and worshipped
+      down the ages as the abode of Gods. Many peaks and mountain lakes in Himachal
+      are considered sacred.
+    </p>
+    <img src="https://tse2.mm.bing.net/th/id/OIP.OalaXqB9hYVo4LPdIzCK3QHaEo?rs=1&pid=ImgDetMain&o=7&rm=3">
+  </div>
+
+  <!-- Content Block 3 -->
+  <div class="himalaya-content light">
+    <img src="https://as2.ftcdn.net/v2/jpg/02/07/68/97/1000_F_207689727_eRH9u5NIQB5VuUXv30Anq0SHdk56w6FQ.jpg">
+    <p>
+      Rivers born of vast glacial fields are the lifeline of people living in
+      Indo-Gangetic plains. Beas, Ravi and Chenab originate from Himachal Pradesh.
+    </p>
+  </div>
+
+</section>
+
+</body>
+</html>

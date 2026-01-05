@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Destinations | Himachal Tourism</title>
+
+<style>
+body { font-family: Arial; margin:0; }
+.navbar { background:#eaf6f7; padding:15px; display:flex; justify-content:space-between; }
+nav a { margin:10px; text-decoration:none; color:black; }
+.active { background:#2e9fa8; color:white; padding:6px 12px; }
+
+.section {  padding:40px; }
+.section img {
+  display:block;
+  margin:0 auto 20px auto;
+  max-width:100%;
+  height:auto;
+  border:6px solid #2e9fa8;
+  border-radius:12px;
+  box-shadow:0 8px 20px rgba(46,159,168,0.18);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.dropdown { width:300px; margin: 0 auto 20px;}
+button {
+  width:100%; padding:12px; background:#2e9fa8;
+  color:white; border:none; cursor:pointer; text-align:left;
+}
+.content { display:none; background:#f1f1f1; padding:10px; }
+
+.dropdown-btn{
+  width: 100%;
+  box-sizing: border-box;
+}
+</style>
+
+<script>
+function toggle(id){
+  let x = document.getElementById(id);
+  x.style.display = (x.style.display==="block")?"none":"block";
+}
+</script>
+</head>
+
+<body>
+
+<div class="navbar">
+  <b>Himachal Tourism</b>
+  <nav>
+    <a class="active">Destinations</a>
+    <a href="contact.html">Contact</a>
+    <a href="accommodations.html">Accommodations</a>
+  </nav>
+</div>
+
+
+<h2>Explore Destinations</h2>
+<div class="section img"></div>
+<img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-674x446/13/f6/e3/e8.jpg"></img>
+<div class="dropdown-btn"></div>
+ <button onclick="toggle('d1')">Hill Stations</button>
+<div id="d1" class="content">
+<p>Shimla</p><p>Manali</p><p>Dalhousie</p>
+</div>
+</div>
+
+<div class="dropdown-btn">
+<button onclick="toggle('d2')">Adventure Tourism</button>
+<div id="d2" class="content">
+<p>Trekking</p><p>Paragliding</p><p>River Rafting</p>
+</div>
+</div>
+
+<div class="dropdown-btn">
+<button onclick="toggle('d3')">Spiritual Places</button>
+<div id="d3" class="content">
+<p>Dharamshala</p><p>Rewalsar</p><p>Chintpurni</p>
+</div>
+</div>
+</div>
+
+</body>
+</html>

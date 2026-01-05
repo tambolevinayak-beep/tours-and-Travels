@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact Us | Himachal Tourism</title>
+
+<style>
+body { font-family: Arial; margin:0; }
+.navbar { background:#eaf6f7; padding:15px; display:flex; justify-content:space-between; }
+nav a { margin:10px; text-decoration:none; color:black; }
+.active { background:#2e9fa8; color:white; padding:6px 12px; }
+
+.section { padding:40px; }
+.section img {
+  display:block;
+  margin:0 auto 20px auto;
+  max-width:100%;
+  height:auto;
+  border:6px solid #2e9fa8;
+  border-radius:12px;
+  box-shadow:0 8px 20px rgba(46,159,168,0.18);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.dropdown { width:300px; }
+button {
+  width:100%; padding:12px; background:#2e9fa8;
+  color:white; border:none; cursor:pointer; text-align:left;
+}
+.content { display:none; background:#f1f1f1; padding:10px; }
+</style>
+
+<script>
+function toggleContact(){
+  let x = document.getElementById("contactInfo");
+  x.style.display = (x.style.display==="block")?"none":"block";
+}
+</script>
+</head>
+
+<body>
+
+<div class="navbar">
+  <b>Himachal Tourism</b>
+    <a class="active">Contact</a>
+    <a href="destinations.html">Destinations</a>
+    <a href="accommodations.html">Accommodations</a>
+  </nav>
+</div>
+
+<div class="section img">
+<h2>Contact Us</h2>
+    
+<img src="https://cdn.pixabay.com/photo/2016/12/15/12/24/contact-us-1908762_1280.png" alt="Contact Us" style="display:block; margin:0 auto 20px auto; max-width:100%; height:auto;">
+
+<div class="dropdown">
+<button onclick="toggleContact()">Contact Details</button>
+<div id="contactInfo" class="content">
+<p><b>Phone:</b> +91 177 2625924</p>
+<p><b>Email:</b> tourism-hp@gov.in</p>
+<p><b>Helpline: +91 1800-1800-21</b></p>
+<p><b>Address:</b> Himachal Pradesh Tourism Development Corporation, Shimla, HP, India</p>
+
+</div>
+</div>
+
+</div>
+</body>
+</html>
